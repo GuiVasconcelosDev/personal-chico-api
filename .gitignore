@@ -1,0 +1,164 @@
+# Ambiente Virtual
+neutro/
+venv/
+env/
+ENV/
+.venv
+
+# Banco de Dados
+*.sqlite3
+*.sqlite
+*.db
+*.dbm
+*.pdb
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Instalações do pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testes
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.brackets.json
+.vs/
+.vscode-test/
+*.njsproj
+*.sln
+*.sw?
+
+# Arquivos de Configuração
+.env
+.env.local
+.env.*.local
+.env.example
+config.local.py
+
+# Variáveis de Ambiente
+.env.development
+.env.production
+.env.test
+
+# Logs
+*.log
+*.logs
+logs/
+*.log.*.gz
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos do Sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Arquivos Temporários
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+*.orig
+.~*
+
+# Node (se houver frontend)
+node_modules/
+package-lock.json
+yarn.lock
+.npm
+.eslintcache
+dist/
+
+# Virtualenv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# SSH Keys
+*.pem
+*.key
+*.pub
+
+# Arquivos Sensíveis
+secrets.json
+credentials.json
+.credentials
+*.pks
+*.pkcs12
+
+# IDEs específicas
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/*
+!.idea/runConfigurations
+!.idea/inspectionProfiles
+
+# Arquivos do Django
+local_settings.py
+/media
+/staticfiles
+/static
+
+# Misc
+.DS_Store
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
